@@ -103,3 +103,8 @@ Output: `build/MMF Gesture Fix.app`; development builds use ad-hoc signing. Poli
 Read [architecture](docs/ARCHITECTURE.md), [contributing](CONTRIBUTING.md), [security](SECURITY.md) and [changelog](CHANGELOG.md). Reports should include OS / Helper versions and a paused-versus-enabled comparison. Review diagnostic files before attaching them.
 
 [MIT licensed](LICENSE). An independent community project, unaffiliated with [Mac Mouse Fix](https://github.com/noah-nuebling/mac-mouse-fix) or its author. It does not redistribute the official application or source and relies on private macOS APIs that may change.
+
+
+### Signed builds
+
+Dispatch **Sign MMF Gesture Fix** on main to verify signing without publishing. Version tags build a notarized universal app ZIP, checksum and manifest in Actions. The existing development build stays ad hoc. Signing does not establish physical mouse compatibility.
